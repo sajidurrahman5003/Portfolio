@@ -1,0 +1,24 @@
+<svg width="720" height="720" viewBox="0 0 720 720" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f305d" />
+      <stop offset="100%" stop-color="#0d1f35" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6f7cff" />
+      <stop offset="100%" stop-color="#1dd1a1" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="720" rx="40" fill="url(#bg)" />
+  <circle cx="360" cy="240" r="110" fill="url(#accent)" opacity="0.95" />
+  <ellipse cx="360" cy="520" rx="185" ry="130" fill="#182841" />
+  <path d="M240 485c0-72 58-130 130-130s130 58 130 130" fill="#0f1a35" />
+  <circle cx="320" cy="220" r="30" fill="#ffffff" opacity="0.95" />
+  <circle cx="400" cy="220" r="30" fill="#ffffff" opacity="0.95" />
+  <path d="M290 280c18 18 82 18 100 0" stroke="#ffffff" stroke-width="14" stroke-linecap="round" fill="none" opacity="0.8" />
+  <rect x="160" y="460" width="400" height="160" rx="30" fill="rgba(255,255,255,0.05)" />
+  <rect x="210" y="490" width="120" height="18" rx="9" fill="#6f7cff" />
+  <rect x="210" y="525" width="260" height="14" rx="7" fill="#ffffff" opacity="0.22" />
+  <rect x="210" y="555" width="180" height="14" rx="7" fill="#ffffff" opacity="0.22" />
+  <rect x="210" y="585" width="140" height="14" rx="7" fill="#ffffff" opacity="0.22" />
+</svg>
